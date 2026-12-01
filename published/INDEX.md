@@ -10,8 +10,8 @@ Regenerate this summary with `python3 scripts/index-published.py`. Re-run
 `mirror-registry.py` only when every local fix has been published — it
 overwrites `dist/` from the registry tarballs.
 
-- packages: **1114**
-- scoped under `@mrfentmen`: **366**
+- packages: **1116**
+- scoped under `@mrfentmen`: **368**
 - total size: **19.6 MB**
 - carrying a licence gate (`MCP_LICENSE_KEY`): **17**
 - carrying tools that answer `Not yet implemented` in the shipped `dist/`: **392**
@@ -42,6 +42,7 @@ overwrites `dist/` from the registry tarballs.
 | `amadeus-mcp` | 1.0.6 | no |  |  |
 | `@mrfentmen/amtrak-mcp` | 1.0.0 | yes |  |  |
 | `anagram-mcp` | 1.0.5 | no |  | 2 |
+| `@mrfentmen/analysis-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/anilist-mcp` | 1.1.0 | no |  |  |
 | `anime-filler-mcp` | 1.0.1 | yes |  |  |
 | `ansible-galaxy-mcp` | 1.0.6 | no |  |  |
@@ -859,6 +860,7 @@ overwrites `dist/` from the registry tarballs.
 | `remoteok-mcp` | 1.0.6 | no |  |  |
 | `repo-forensics-mcp` | 1.0.1 | yes |  |  |
 | `repology-mcp` | 1.0.1 | no |  |  |
+| `@mrfentmen/research-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/resend-mcp` | 1.1.6 | no |  |  |
 | `restful-api-dev-mcp` | 1.0.2 | no |  | 2 |
 | `retrogachievements-mcp` | 1.0.3 | no |  | 1 |

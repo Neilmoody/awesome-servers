@@ -55,6 +55,7 @@ test("analysis-mcp handshake, tools/list and jwt_decode", async () => {
     const [initLine, toolsLine, callLine] = await readLines(child, 3)
     const init = JSON.parse(initLine)
     assert.equal(init.result.serverInfo.name, "analysis")
+    assert.equal(init.result.serverInfo.version, "1.0.1")
 
     const tools = JSON.parse(toolsLine)
     const names = tools.result.tools.map((t) => t.name)

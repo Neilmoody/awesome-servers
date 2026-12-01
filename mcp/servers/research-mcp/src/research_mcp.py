@@ -59,7 +59,7 @@ def handle(req):
             "result": {
                 "protocolVersion": "2024-11-05",
                 "capabilities": {"tools": {}},
-                "serverInfo": {"name": "research", "version": "0.1.0"},
+                "serverInfo": {"name": "research", "version": "1.0.1"},
             },
         }
 

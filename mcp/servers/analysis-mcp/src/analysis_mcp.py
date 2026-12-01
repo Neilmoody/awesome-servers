@@ -518,7 +518,7 @@ def corpus_topics():
 
 # ------------------------------------------------------------------ server
 
-srv = Server("analysis", "1.0.0")
+srv = Server("analysis", "1.0.1")
 
 srv.tool("extract_endpoints", "Mine a JS/TS bundle for API paths, external "
         "services, object identifiers and hardcoded secrets.",
